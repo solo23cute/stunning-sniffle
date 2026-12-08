@@ -6,21 +6,25 @@ A mobile-first 3D endless runner and Puffle collection game for Android, built w
 
 ## Download
 
-Android builds are published on the [Releases](../../releases) page. Download the APK, allow installs from this source on your device, and open the file to install.
+The v1.0 build is committed in this repository at the [`v1.0` tag](https://github.com/solo23cute/stunning-sniffle/tree/v1.0):
+
+**[Download `app-release.apk`](https://raw.githubusercontent.com/solo23cute/stunning-sniffle/v1.0/app-release.apk)** — 11,433,676 bytes
+
+The v1.0 GitHub Release has no attached assets, so this committed file is the release build. Allow installs from this source on your device when asked, then open the downloaded file to install.
 
 | | |
 |---|---|
 | Release | v1.0 |
 | Package | `com.spritehollows.pufflerush` |
 | Version | 1.0 (versionCode 1) |
-| File | `puffle-rush-v1.0.apk` |
+| File | [`app-release.apk`](https://raw.githubusercontent.com/solo23cute/stunning-sniffle/v1.0/app-release.apk) |
 | Size | 11,433,676 bytes (11.4 MB) |
 | SHA-256 | `859952759fdf5ab44f720ca4a8b0e5de353eb15c1887736ed6f1c0f1187d0c1f` |
 
 Check a download before installing it:
 
 ```bash
-sha256sum puffle-rush-v1.0.apk
+sha256sum app-release.apk
 ```
 
 ## Signing
@@ -41,3 +45,7 @@ A debug key is also not a secret: anyone holding a standard debug keystore can s
 - **Double-tap** — Puffle special
 
 Progress is saved on device.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for release history, artifact names and checksums.
